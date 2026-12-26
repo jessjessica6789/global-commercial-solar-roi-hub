@@ -1,1 +1,0 @@
-# global-commercial-solar-roi-hub
